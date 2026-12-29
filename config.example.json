@@ -1,0 +1,7 @@
+{
+  "user": "你的豆瓣id，个人页面网址 /people/ 后面那一串数字",
+  "year": 2026,
+  "logo": "logo.png",
+  "out_dir": ".",
+  "exclude": []
+}

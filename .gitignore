@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# 自己的数据和产出，不要提交
+config.json
+logo.png
+读书记录.csv
+读书记录.meta.json
+作者信息.csv
+*读书报告*.html
+*读书报告*.png
